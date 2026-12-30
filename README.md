@@ -1,6 +1,6 @@
 # Karim Mohamed Shebl
 
-Backend Software Engineer working primarily with **.NET** and **Python**. I focus on distributed backends, database performance, real-time systems, and production AI pipelines.
+Backend Software Engineer working primarily with **.NET**. I focus on distributed backends, database performance, real-time systems, and production AI pipelines.
 
 I hold a B.Sc. in Computers and Artificial Intelligence from Cairo University and completed the 9-month Professional Development diploma at ITI. Before getting deep into system architecture, I spent years in competitive programming—which still shapes how I think about performance, edge cases, and data structures.
 
