@@ -4,12 +4,6 @@ Backend Software Engineer working primarily with **.NET**. I focus on distribute
 
 I hold a B.Sc. in Computers and Artificial Intelligence from Cairo University and completed the 9-month Professional Development diploma at ITI. Before getting deep into system architecture, I spent years in competitive programming—which still shapes how I think about performance, edge cases, and data structures.
 
-### What I Build
-
-* **Backend Systems:** Clean Architecture, CQRS/MediatR, polyglot persistence (SQL Server, PostgreSQL, MongoDB), and background job processing with Hangfire.
-* **Real-Time & Search:** SignalR hubs, LiveKit SFU integrations, and Elasticsearch fuzzy/prefix search.
-* **AI & Document Pipelines:** RAG verification agents (LangGraph, Atlas Vector Search), hybrid OCR services, and RTL Arabic PDF generation.
-
 ### Highlighted Repositories
 
 | Project | What it is | Core Stack |
