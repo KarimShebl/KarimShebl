@@ -8,8 +8,8 @@ I hold a B.Sc. in Computers and Artificial Intelligence from Cairo University an
 
 | Project | What it is | Core Stack |
 | :--- | :--- | :--- |
-| [**Articlash**](https://github.com/KarimShebl) | AI-judged art contest & social platform with an 11-tier Elo engine and real-time chat. | `.NET 8`, `SQL Server`, `MongoDB`, `SignalR`, `Elasticsearch`, `Hangfire` |
-| [**Haqqi**](https://github.com/KarimShebl) | Legal complaint & regulatory platform featuring a RAG Guard Agent and hybrid Arabic OCR. | `.NET 10`, `FastAPI`, `LangGraph`, `Atlas Vector Search`, `PaddleOCR` |
+| [**Articlash**](https://github.com/00Eslam00/Articlash) | AI-judged art contest & social platform with an 11-tier Elo engine and real-time chat. | `.NET 8`, `SQL Server`, `MongoDB`, `SignalR`, `Elasticsearch`, `Hangfire` |
+| [**Haqqi**](https://github.com/HaqQI-Team) | Legal complaint & regulatory platform featuring a RAG Guard Agent and hybrid Arabic OCR. | `.NET 10`, `FastAPI`, `LangGraph`, `Atlas Vector Search`, `PaddleOCR` |
 
 ### Tech Stack
 
